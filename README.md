@@ -1,4 +1,4 @@
-markdown ![Screenshot](assets/screenshot.png)
+markdown ![Screenshot](assets/sharp.jpg)
 # Sharp Compet QS-2130 Calculator (Tkinter)
 
 A desktop calculator app built with Python's `tkinter`, styled to look like the
